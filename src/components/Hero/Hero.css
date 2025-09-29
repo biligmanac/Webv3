@@ -1,0 +1,114 @@
+.hero {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 140px;
+  padding: 0 20px;
+}
+
+.hero__container {
+  width: 100%;
+  max-width: 1340px;
+  height: 690px;
+  display: flex;
+  opacity: 1;
+  position: relative;
+}
+
+.hero__content {
+  width: calc(100% - 654.49px);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+  padding-right: 40px;
+}
+
+.hero__title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 70px;
+  line-height: 120%;
+  font-weight: 400;
+  color: #000;
+  margin-bottom: 30px;
+  text-align: left;
+  width: 100%;
+  letter-spacing: 1px;
+}
+
+.hero__description {
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  line-height: 140%;
+  font-weight: 400;
+  color: #000;
+  margin-bottom: 40px;
+  text-align: left;
+  width: 100%;
+  max-width: 500px;
+  letter-spacing: 0px;
+}
+
+.hero__actions {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.hero__button {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 28px;
+  font-weight: 400; 
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.hero__button--primary {
+  width: 282px;
+  height: 82px;
+  background: #396448;
+  border-radius: 20px;
+  padding: 24px 40px;
+  gap: 10px;
+  color: #fff;
+}
+
+.hero__button--whatsapp {
+  width: 282px;
+  height: 82px;
+  background: #f9f4f0;
+  border: 1px solid #000;
+  border-radius: 20px;
+  padding: 24px 40px;
+  gap: 10px;
+  color: #000;
+}
+
+.hero__image {
+  width: 654.49px;
+  height: 690px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  opacity: 1;
+  border-radius: 30px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.hero__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 30px;
+  transition: transform 0.3s ease;
+
+}

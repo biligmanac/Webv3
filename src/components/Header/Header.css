@@ -1,0 +1,147 @@
+.header {
+  width: 100%;
+  max-width: 1340px;
+  height: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px auto 0;
+  padding: 0 20px;
+  background: none;
+}
+
+.header__container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__logo {
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  line-height: 120%;
+  color: #000;
+  padding-right: 180px;
+  flex-shrink: 0;
+}
+
+.header__logo img {
+  display: block;
+  width: 65px; 
+  height: 120px;
+  object-fit: contain; 
+  object-position: center; 
+}
+
+.header__nav {
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  justify-content: space-between;
+}
+
+.header__menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 40px;
+  flex-grow: 1;
+  justify-content: flex-start;
+}
+
+.header__menu a {
+  text-decoration: none;
+  color: #000;
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  line-height: 120%;
+  font-weight: 400;
+  transition: color 0.3s ease;
+  white-space: nowrap;
+}
+
+.header__menu a:hover {
+  color: #666;
+}
+
+.header__number {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 28px;
+  color: #000;
+  margin-left: auto;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1200px) {
+  .header__logo {
+    padding-right: 100px;
+  }
+  
+  .header__menu {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 992px) {
+  .header {
+    height: auto;
+    padding: 10px 20px;
+    flex-wrap: wrap;
+  }
+  
+  .header__logo {
+    padding-right: 50px;
+  }
+  
+  .header__logo img {
+    width: 55px;
+    height: 100px;
+  }
+  
+  .header__menu {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .header__number {
+    font-size: 24px;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .header__container {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .header__logo {
+    padding-right: 0;
+    text-align: center;
+  }
+  
+  .header__logo img {
+    width: 45px;
+    height: 80px;
+  }
+  
+  .header__nav {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .header__menu {
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  .header__number {
+    margin-top: 10px;
+  }
+}

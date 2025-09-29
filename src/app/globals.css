@@ -1,0 +1,49 @@
+@font-face {
+  font-family: 'Bebas Neue';
+  src: url('/fonts/BebasNeue-Regular.woff2') format('woff2'),
+       url('/fonts/BebasNeue-Regular.woff') format('woff'),
+       url('/fonts/BebasNeue-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: #f9f4f0;
+  overflow-x: hidden;
+}
+
+:root {
+  --black: #000000;
+  --white: #ffffff;
+  --gray: #666666;
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-raleway: "Raleway", sans-serif;
+}
+
+.caption {
+  font-family: var(--font-raleway);
+  font-size: 14px;
+  line-height: 120%;
+  font-weight: 400;
+}
+
+.container {
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+main {
+  min-height: calc(100vh - 120px - 424px);
+  flex: 1;
+}
+
