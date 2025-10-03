@@ -1,3 +1,13 @@
+@font-face {
+    font-family: 'Bebas Neue';
+    src: url('/fonts/ofont.ru_Bebas_Neue.woff2') format('woff2'),
+         url('/fonts/ofont.ru_Bebas_Neue.woff') format('woff'),
+         url('/fonts/ofont.ru_Bebas_Neue.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
 .about {
   width: 100%;
   background: #f9f4f0;
@@ -16,14 +26,13 @@
   font-family: "Bebas Neue", sans-serif;
   font-size: 70px;
   font-weight: 400;
-  color: #000000;
+  color: #272727;
   text-align: center;
   margin-bottom: 50px;
   line-height: 120%;
   letter-spacing: 1px;
 }
 
-/* Layout контейнер */
 .about__layout {
   width: 1340px;
   height: 428px;
@@ -35,14 +44,12 @@
   opacity: 1;
 }
 
-/* Общие стили для всех элементов */
 .about__item {
   opacity: 1;
   border-radius: 30px;
   overflow: hidden;
 }
 
-/* Стили для картинок */
 .about__image--1 {
   width: 350px;
   height: 260px;
@@ -54,7 +61,7 @@
   width: 370px;
   height: 428px;
   grid-column: 5;
-  grid-row: 1 / span 3; /* Занимает всю высоту layout */
+  grid-row: 1 / span 3; 
 }
 
 .about__image--2 {
@@ -70,11 +77,10 @@
   object-fit: cover;
 }
 
-/* Стили для плашек с текстом */
 .about__card--1 {
   width: 580px;
   height: 260px;
-  background: #ffffff;
+  background: #EFE9E3;
   grid-column: 3;
   grid-row: 1;
   display: flex;
@@ -86,7 +92,7 @@
 .about__card--2 {
   width: 420px;
   height: 148px;
-  background: #ffffff;
+  background: #EFE9E3;
   grid-column: 1;
   grid-row: 3;
   display: flex;
@@ -98,7 +104,7 @@
 .about__card--3 {
   width: 300px;
   height: 148px;
-  background: #ffffff;
+  background: #EFE9E3;
   margin-left: 275px;
   grid-row: 3;
   display: flex;
@@ -111,16 +117,15 @@
   font-family: "Raleway", sans-serif;
   font-size: 18px;
   font-weight: 400;
-  color: #000000;
+  color: #272727;
   line-height: 140%;
   margin: 0;
   text-align: left;
-  word-wrap: break-word; /* Перенос длинных слов */
-  overflow-wrap: break-word; /* Перенос длинных слов */
-  white-space: normal; /* Разрешить перенос строк */
+  word-wrap: break-word; 
+  overflow-wrap: break-word; 
+  white-space: normal; 
 }
 
-/* Адаптивность */
 @media (max-width: 1400px) {
   .about__layout {
     width: 100%;

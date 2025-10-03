@@ -6,9 +6,9 @@ const Footer = () => {
     <footer className="footer">
       <div className="footer__container">
         <div className="footer__content">
-          {/* Левая часть - логотип и контакты */}
+          {}
           <div className="footer__left">
-            {/* Логотип */}
+            {}
             <div className="footer__logo">
               <img 
                 src="/images/logo_footer.png" 
@@ -17,7 +17,7 @@ const Footer = () => {
               />
             </div>
 
-            {/* Контакты и соцсети */}
+            {}
             <div className="footer__contacts">
               <h3 className="footer__title">КОНТАКТЫ</h3>
               
@@ -63,9 +63,9 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Правая часть - навигационные колонки */}
+          {}
           <div className="footer__navigation">
-            {/* О нас */}
+            {}
             <div className="footer__nav-column">
               <h4 className="footer__nav-title">О НАС</h4>
               <nav className="footer__nav">
@@ -76,7 +76,7 @@ const Footer = () => {
               </nav>
             </div>
 
-            {/* Шарпей */}
+            {}
             <div className="footer__nav-column">
               <h4 className="footer__nav-title">ШАРПЕЙ</h4>
               <nav className="footer__nav">
@@ -88,7 +88,7 @@ const Footer = () => {
               </nav>
             </div>
 
-            {/* Сиба-ину */}
+            {}
             <div className="footer__nav-column">
               <h4 className="footer__nav-title">СИБА-ИНУ</h4>
               <nav className="footer__nav">
@@ -100,7 +100,7 @@ const Footer = () => {
               </nav>
             </div>
 
-            {/* Корги */}
+            {}
             <div className="footer__nav-column">
               <h4 className="footer__nav-title">КОРГИ</h4>
               <nav className="footer__nav">
@@ -112,7 +112,7 @@ const Footer = () => {
               </nav>
             </div>
 
-            {/* Померанский шпиц */}
+            {}
             <div className="footer__nav-column">
               <h4 className="footer__nav-title">ПОМЕРАНСКИЙ ШПИЦ</h4>
               <nav className="footer__nav">

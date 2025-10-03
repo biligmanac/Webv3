@@ -1,0 +1,272 @@
+.advantages {
+  width: 1341px;
+  height: 717px;
+  position: absolute;
+  top: 2669px;
+  left: 290px;
+}
+
+.advantages__title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 70px;
+  font-weight: 400;
+  color: #272727;
+  text-align: center;
+  margin-bottom: 50px;
+  line-height: 120%;
+  letter-spacing: 1px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.advantages__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: absolute;
+  top: 120px;
+  left: 0;
+  right: 0;
+  height: 639px; 
+}
+
+.advantages__cards-wrapper {
+  flex: 0 0 auto;
+  position: relative;
+  z-index: 2;
+  width: 884px; 
+}
+
+.advantages__container {
+  width: 884px;
+  height: 430px;
+  display: grid;
+  grid-template-columns: 427px 10px 427px;
+  grid-template-rows: 200px 10px 200px;
+  gap: 10px;
+  margin-left: 0; 
+  margin-top: 110px;
+}
+
+.advantages__card {
+  width: 427px;
+  height: 200px;
+  background: #EFE9E3;
+  border-radius: 30px;
+  padding: 30px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.advantages__card:nth-child(1) {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.advantages__card:nth-child(2) {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.advantages__card:nth-child(3) {
+  grid-column: 1;
+  grid-row: 3;
+}
+
+.advantages__card:nth-child(4) {
+  grid-column: 3;
+  grid-row: 3;
+}
+
+.advantages__card-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #272727;
+  line-height: 120%;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  margin-top: 65px;
+  text-align: left;
+  
+}
+
+.advantages__card-description {
+  font-family: "Raleway", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 120%;
+  color: #272727;
+  text-align: left;
+}
+
+.advantages__image {
+  width: 639px; 
+  height: 639px;
+  position: absolute;
+  right: 0; 
+  top: 0;
+  z-index: 1;
+}
+
+.advantages__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+@media (max-width: 1919px) {
+  .advantages {
+    width: 100%;
+    max-width: 1341px;
+    height: auto;
+    position: relative;
+    top: auto;
+    left: auto;
+    margin: 100px auto;
+    padding: 0 20px;
+  }
+
+  .advantages__content {
+    position: relative;
+    top: auto;
+    left: auto;
+  }
+
+  .advantages__title {
+    position: relative;
+    margin-bottom: 40px;
+  }
+}
+
+/* Адаптив для планшетов */
+@media (max-width: 1400px) {
+  .advantages__content {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .advantages__cards-wrapper {
+    order: 2;
+  }
+
+  .advantages__image {
+    order: 1;
+    width: 100%;
+    max-width: 958px;
+    height: 500px;
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+  }
+}
+
+/* Адаптив для мобильных */
+@media (max-width: 1024px) {
+  .advantages__container {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(4, auto);
+    grid-template-areas: 
+      "card1"
+      "card2" 
+      "card3"
+      "card4";
+    gap: 20px;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+  }
+
+  .advantages__card {
+    width: 100%;
+    height: auto;
+    min-height: 150px;
+    padding: 25px;
+  }
+
+  .advantages__card:nth-child(1) { grid-area: card1; }
+  .advantages__card:nth-child(2) { grid-area: card2; }
+  .advantages__card:nth-child(3) { grid-area: card3; }
+  .advantages__card:nth-child(4) { grid-area: card4; }
+
+  .advantages__title {
+    font-size: 48px;
+    margin-bottom: 30px;
+  }
+
+  .advantages__image {
+    height: 400px;
+  }
+}
+
+/* Адаптив для маленьких экранов */
+@media (max-width: 768px) {
+  .advantages {
+    margin: 60px auto;
+    padding: 0 15px;
+  }
+
+  .advantages__title {
+    font-size: 36px;
+    margin-bottom: 25px;
+  }
+
+  .advantages__container {
+    gap: 15px;
+  }
+
+  .advantages__card {
+    padding: 20px;
+    min-height: 130px;
+  }
+
+  .advantages__card-title {
+    font-size: 24px;
+    margin-bottom: 8px;
+  }
+
+  .advantages__card-description {
+    font-size: 16px;
+    line-height: 130%;
+  }
+
+  .advantages__image {
+    height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .advantages {
+    margin: 40px auto;
+  }
+
+  .advantages__title {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  .advantages__card {
+    padding: 15px;
+    min-height: 120px;
+    border-radius: 20px;
+  }
+
+  .advantages__card-title {
+    font-size: 20px;
+  }
+
+  .advantages__card-description {
+    font-size: 14px;
+  }
+
+  .advantages__image {
+    height: 250px;
+  }
+}

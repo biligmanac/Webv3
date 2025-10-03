@@ -119,14 +119,13 @@
   transition: color 0.3s ease;
 }
 
-/* ИСПРАВЛЕННАЯ НАВИГАЦИЯ - ближе к левой части и выровнена по header */
 .footer__navigation {
   display: flex;
-  gap: 60px; /* Уменьшил отступ между колонками */
+  gap: 60px; 
   flex-wrap: wrap;
-  justify-content: flex-start; /* Изменил на flex-start чтобы было ближе к левой части */
+  justify-content: flex-start; 
   flex: 1;
-  margin-left: 20px; /* Добавил отступ слева чтобы не прилипало вплотную */
+  margin-left: 20px; 
 }
 
 .footer__nav-column {

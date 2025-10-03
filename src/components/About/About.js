@@ -7,15 +7,15 @@ const About = () => {
       <div className="about__container">
         <h2 className="about__title">О ПИТОМНИКЕ</h2>
         
-        {/* Layout контейнер */}
+        {}
         <div className="about__layout">
           
-          {/* Элемент 1: Картинка (350x260) */}
+          {}
           <div className="about__item about__image--1">
             <img src="/images/about.png" alt="О питомнике 1" />
           </div>
           
-          {/* Элемент 2: Текст на плашке (580x260) */}
+          {}
           <div className="about__item about__card--1">
             <p className="about__text">
               Мы занимаемся разведением собак с 1994 года.<br />
@@ -23,7 +23,7 @@ const About = () => {
             </p>
           </div>
           
-          {/* Элемент 3: Картинка на всю высоту (370x428) */}
+          {}
           <div className="about__item about__image--large">
             <img src="/images/about1.png" alt="О питомнике 2" />
           </div>

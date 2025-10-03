@@ -1,11 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Raleway:wght@400;700&display=swap');
+
 @font-face {
-  font-family: 'Bebas Neue';
-  src: url('/fonts/BebasNeue-Regular.woff2') format('woff2'),
-       url('/fonts/BebasNeue-Regular.woff') format('woff'),
-       url('/fonts/BebasNeue-Regular.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
+    font-family: 'Bebas Neue';
+    src: url('/fonts/bebasneuecyrillic.woff2') format('woff2'),
+         url('/fonts/bebasneuecyrillic.woff') format('woff'),
+         url('/fonts/bebasneuecyrillic.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
 }
 
 * {
@@ -22,11 +24,11 @@ body {
 }
 
 :root {
-  --black: #000000;
-  --white: #ffffff;
+  --black: #272727;
+  --white: #F9F4F0;
   --gray: #666666;
-  --font-bebas: "Bebas Neue", sans-serif;
-  --font-raleway: "Raleway", sans-serif;
+  --font-bebas: 'Bebas Neue', sans-serif;
+  --font-raleway: 'Raleway', sans-serif;
 }
 
 .caption {
@@ -46,4 +48,3 @@ main {
   min-height: calc(100vh - 120px - 424px);
   flex: 1;
 }
-
